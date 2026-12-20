@@ -1,0 +1,151 @@
+cle,categorie,date,type,actif,montant,ref_plateforme,ref_portefeuille,ref_comptabilite,motif
+ATT-001,attente_justificatif,2026-10-28,vente,ETH,-3.19,PLAT-ATT-001,PORT-ATT-001,,pièce justificative absente
+ATT-002,attente_justificatif,2026-08-26,achat,DAI,0.6726,PLAT-ATT-002,PORT-ATT-002,,pièce justificative absente
+ATT-003,attente_justificatif,2026-10-13,reception,ETH,4.4167,PLAT-ATT-003,PORT-ATT-003,,pièce justificative absente
+ATT-004,attente_justificatif,2026-11-06,envoi,DAI,-1.1843,PLAT-ATT-004,PORT-ATT-004,,pièce justificative absente
+ATT-005,attente_justificatif,2026-02-19,depot,ETH,2.3222,PLAT-ATT-005,PORT-ATT-005,,pièce justificative absente
+ATT-006,attente_justificatif,2026-11-21,reception,USDC,2.1007,PLAT-ATT-006,PORT-ATT-006,,pièce justificative absente
+ATT-007,attente_justificatif,2026-12-06,retrait,USDC,-3.0888,PLAT-ATT-007,PORT-ATT-007,,pièce justificative absente
+ATT-008,attente_justificatif,2026-02-03,vente,WBTC,-1.2472,PLAT-ATT-008,PORT-ATT-008,,pièce justificative absente
+ATT-009,attente_justificatif,2026-12-07,retrait,WBTC,-4.3572,PLAT-ATT-009,PORT-ATT-009,,pièce justificative absente
+ATT-010,attente_justificatif,2026-05-15,depot,WBTC,1.6514,PLAT-ATT-010,PORT-ATT-010,,pièce justificative absente
+ATT-011,attente_justificatif,2026-10-27,depot,WBTC,2.46,PLAT-ATT-011,PORT-ATT-011,,pièce justificative absente
+ATT-012,attente_justificatif,2026-11-10,achat,WBTC,0.1763,PLAT-ATT-012,PORT-ATT-012,,pièce justificative absente
+ATT-013,attente_justificatif,2026-07-21,frais,ETH,-3.5326,PLAT-ATT-013,PORT-ATT-013,,pièce justificative absente
+ATT-014,attente_justificatif,2026-05-13,frais,ETH,-1.5366,PLAT-ATT-014,PORT-ATT-014,,pièce justificative absente
+ATT-015,attente_justificatif,2026-05-05,reception,ETH,4.4703,PLAT-ATT-015,PORT-ATT-015,,pièce justificative absente
+ATT-016,attente_justificatif,2026-05-27,depot,ETH,0.6457,PLAT-ATT-016,PORT-ATT-016,,pièce justificative absente
+ATT-017,attente_justificatif,2026-07-28,depot,DAI,2.573,PLAT-ATT-017,PORT-ATT-017,,pièce justificative absente
+ATT-018,attente_justificatif,2026-11-08,vente,WBTC,-1.1497,PLAT-ATT-018,PORT-ATT-018,,pièce justificative absente
+ATT-019,attente_justificatif,2026-04-07,frais,WBTC,-2.4119,PLAT-ATT-019,PORT-ATT-019,,pièce justificative absente
+ATT-020,attente_justificatif,2026-02-04,envoi,ETH,-3.9768,PLAT-ATT-020,PORT-ATT-020,,pièce justificative absente
+ATT-021,attente_justificatif,2026-08-02,envoi,ETH,-0.5915,PLAT-ATT-021,PORT-ATT-021,,pièce justificative absente
+ATT-022,attente_justificatif,2026-10-13,achat,ETH,2.4301,PLAT-ATT-022,PORT-ATT-022,,pièce justificative absente
+ATT-023,attente_justificatif,2026-01-19,envoi,USDC,-0.0351,PLAT-ATT-023,PORT-ATT-023,,pièce justificative absente
+ATT-024,attente_justificatif,2026-09-05,frais,USDC,-1.8902,PLAT-ATT-024,PORT-ATT-024,,pièce justificative absente
+ATT-025,attente_justificatif,2026-03-23,reception,WBTC,2.2109,PLAT-ATT-025,PORT-ATT-025,,pièce justificative absente
+ATT-026,attente_justificatif,2026-01-02,achat,WBTC,2.1201,PLAT-ATT-026,PORT-ATT-026,,pièce justificative absente
+ATT-027,attente_justificatif,2026-01-19,reception,USDC,4.7653,PLAT-ATT-027,PORT-ATT-027,,pièce justificative absente
+ATT-028,attente_justificatif,2026-12-26,envoi,DAI,-1.4078,PLAT-ATT-028,PORT-ATT-028,,pièce justificative absente
+ATT-029,attente_justificatif,2026-10-12,reception,USDC,4.9276,PLAT-ATT-029,PORT-ATT-029,,pièce justificative absente
+ATT-030,attente_justificatif,2026-09-21,frais,ETH,-3.8602,PLAT-ATT-030,PORT-ATT-030,,pièce justificative absente
+ATT-031,attente_justificatif,2026-10-23,achat,WBTC,3.4291,PLAT-ATT-031,PORT-ATT-031,,pièce justificative absente
+ATT-032,attente_justificatif,2026-12-10,frais,USDC,-3.8259,PLAT-ATT-032,PORT-ATT-032,,pièce justificative absente
+ATT-033,attente_justificatif,2026-01-01,achat,USDC,2.7287,PLAT-ATT-033,PORT-ATT-033,,pièce justificative absente
+ATT-034,attente_justificatif,2026-07-14,reception,USDC,2.2315,PLAT-ATT-034,PORT-ATT-034,,pièce justificative absente
+ATT-035,attente_justificatif,2026-11-27,achat,ETH,3.9575,PLAT-ATT-035,PORT-ATT-035,,pièce justificative absente
+ATT-036,attente_justificatif,2026-10-27,reception,ETH,2.0635,PLAT-ATT-036,PORT-ATT-036,,pièce justificative absente
+ATT-037,attente_justificatif,2026-06-15,achat,ETH,3.8067,PLAT-ATT-037,PORT-ATT-037,,pièce justificative absente
+ATT-038,attente_justificatif,2026-11-18,vente,USDC,-1.8652,PLAT-ATT-038,PORT-ATT-038,,pièce justificative absente
+ATT-039,attente_justificatif,2026-09-11,frais,DAI,-1.6756,PLAT-ATT-039,PORT-ATT-039,,pièce justificative absente
+ATT-040,attente_justificatif,2026-09-21,reception,ETH,3.0757,PLAT-ATT-040,PORT-ATT-040,,pièce justificative absente
+ATT-041,attente_justificatif,2026-08-13,frais,USDC,-3.3673,PLAT-ATT-041,PORT-ATT-041,,pièce justificative absente
+ATT-042,attente_justificatif,2026-09-16,vente,WBTC,-3.889,PLAT-ATT-042,PORT-ATT-042,,pièce justificative absente
+ATT-043,attente_justificatif,2026-06-12,vente,DAI,-0.6274,PLAT-ATT-043,PORT-ATT-043,,pièce justificative absente
+ATT-044,attente_justificatif,2026-01-02,reception,USDC,2.0899,PLAT-ATT-044,PORT-ATT-044,,pièce justificative absente
+ATT-045,attente_justificatif,2026-06-13,vente,WBTC,-0.2441,PLAT-ATT-045,PORT-ATT-045,,pièce justificative absente
+ATT-046,attente_justificatif,2026-04-12,frais,DAI,-2.5753,PLAT-ATT-046,PORT-ATT-046,,pièce justificative absente
+ATT-047,attente_justificatif,2026-03-27,vente,DAI,-0.8185,PLAT-ATT-047,PORT-ATT-047,,pièce justificative absente
+ATT-048,attente_justificatif,2026-08-25,frais,WBTC,-4.445,PLAT-ATT-048,PORT-ATT-048,,pièce justificative absente
+ATT-049,attente_justificatif,2026-02-22,frais,WBTC,-0.9002,PLAT-ATT-049,PORT-ATT-049,,pièce justificative absente
+ATT-050,attente_justificatif,2026-02-18,achat,WBTC,1.9545,PLAT-ATT-050,PORT-ATT-050,,pièce justificative absente
+ATT-051,attente_justificatif,2026-08-23,depot,USDC,1.1413,PLAT-ATT-051,PORT-ATT-051,,pièce justificative absente
+ATT-052,attente_justificatif,2026-04-28,depot,USDC,2.2785,PLAT-ATT-052,PORT-ATT-052,,pièce justificative absente
+ATT-053,attente_justificatif,2026-07-08,frais,DAI,-0.9136,PLAT-ATT-053,PORT-ATT-053,,pièce justificative absente
+ATT-054,attente_justificatif,2026-04-01,frais,DAI,-1.3367,PLAT-ATT-054,PORT-ATT-054,,pièce justificative absente
+ATT-055,attente_justificatif,2026-04-05,vente,DAI,-4.8339,PLAT-ATT-055,PORT-ATT-055,,pièce justificative absente
+ATT-056,attente_justificatif,2026-12-16,achat,ETH,3.5905,PLAT-ATT-056,PORT-ATT-056,,pièce justificative absente
+ATT-057,attente_justificatif,2026-08-25,vente,ETH,-4.4207,PLAT-ATT-057,PORT-ATT-057,,pièce justificative absente
+ATT-058,attente_justificatif,2026-03-24,frais,DAI,-1.4456,PLAT-ATT-058,PORT-ATT-058,,pièce justificative absente
+ATT-059,attente_justificatif,2026-12-26,frais,ETH,-0.3864,PLAT-ATT-059,PORT-ATT-059,,pièce justificative absente
+ATT-060,attente_justificatif,2026-12-13,vente,DAI,-2.4229,PLAT-ATT-060,PORT-ATT-060,,pièce justificative absente
+ECA-001,ecart_a_examiner,2026-01-26,vente,DAI,-1.6406,PLAT-ECA-001,PORT-ECA-001,COMP-ECA-001,"montants divergents entre sources : plateforme=-1.6406, portefeuille=-1.6406, comptabilite=-1.8047"
+ECA-002,ecart_a_examiner,2026-11-18,vente,WBTC,-1.1875,PLAT-ECA-002,PORT-ECA-002,COMP-ECA-002,"montants divergents entre sources : plateforme=-1.1875, portefeuille=-1.1875, comptabilite=-1.3063"
+ECA-003,ecart_a_examiner,2026-04-11,achat,ETH,3.7533,PLAT-ECA-003,PORT-ECA-003,COMP-ECA-003,"montants divergents entre sources : plateforme=3.7533, portefeuille=3.7533, comptabilite=4.1286"
+ECA-004,ecart_a_examiner,2026-02-22,envoi,USDC,-6.8426,PLAT-ECA-004,PORT-ECA-004,COMP-ECA-004,"montants divergents entre sources : plateforme=-6.8426, portefeuille=-6.8426, comptabilite=-7.5269"
+ECA-005,ecart_a_examiner,2026-05-02,retrait,DAI,-5.6112,PLAT-ECA-005,PORT-ECA-005,COMP-ECA-005,"montants divergents entre sources : plateforme=-5.6112, portefeuille=-5.6112, comptabilite=-6.1723"
+ECA-006,ecart_a_examiner,2026-09-01,frais,WBTC,-7.2907,PLAT-ECA-006,PORT-ECA-006,COMP-ECA-006,"montants divergents entre sources : plateforme=-7.2907, portefeuille=-7.2907, comptabilite=-8.0198"
+ECA-007,ecart_a_examiner,2026-04-02,vente,ETH,-6.3023,PLAT-ECA-007,PORT-ECA-007,COMP-ECA-007,"montants divergents entre sources : plateforme=-6.3023, portefeuille=-6.3023, comptabilite=-6.9325"
+ECA-008,ecart_a_examiner,2026-09-28,frais,WBTC,-0.9846,PLAT-ECA-008,PORT-ECA-008,COMP-ECA-008,"montants divergents entre sources : plateforme=-0.9846, portefeuille=-0.9846, comptabilite=-1.0831"
+ECA-009,ecart_a_examiner,2026-07-07,reception,DAI,7.8965,PLAT-ECA-009,PORT-ECA-009,COMP-ECA-009,"montants divergents entre sources : plateforme=7.8965, portefeuille=7.8965, comptabilite=8.6861"
+ECA-010,ecart_a_examiner,2026-05-26,achat,ETH,1.4085,PLAT-ECA-010,PORT-ECA-010,COMP-ECA-010,"montants divergents entre sources : plateforme=1.4085, portefeuille=1.4085, comptabilite=1.5494"
+ECA-011,ecart_a_examiner,2026-11-09,envoi,ETH,-2.6449,PLAT-ECA-011,PORT-ECA-011,COMP-ECA-011,"montants divergents entre sources : plateforme=-2.6449, portefeuille=-2.6449, comptabilite=-2.9094"
+ECA-012,ecart_a_examiner,2026-06-14,depot,DAI,1.7891,PLAT-ECA-012,PORT-ECA-012,COMP-ECA-012,"montants divergents entre sources : plateforme=1.7891, portefeuille=1.7891, comptabilite=1.968"
+ECA-013,ecart_a_examiner,2026-10-13,envoi,WBTC,-4.1851,PLAT-ECA-013,PORT-ECA-013,COMP-ECA-013,"montants divergents entre sources : plateforme=-4.1851, portefeuille=-4.1851, comptabilite=-4.6036"
+ECA-014,ecart_a_examiner,2026-05-12,envoi,DAI,-1.704,PLAT-ECA-014,PORT-ECA-014,COMP-ECA-014,"montants divergents entre sources : plateforme=-1.704, portefeuille=-1.704, comptabilite=-1.8744"
+ECA-015,ecart_a_examiner,2026-01-15,reception,WBTC,6.5021,PLAT-ECA-015,PORT-ECA-015,COMP-ECA-015,"montants divergents entre sources : plateforme=6.5021, portefeuille=6.5021, comptabilite=7.1523"
+ECA-016,ecart_a_examiner,2026-05-15,frais,DAI,-6.6166,PLAT-ECA-016,PORT-ECA-016,COMP-ECA-016,"montants divergents entre sources : plateforme=-6.6166, portefeuille=-6.6166, comptabilite=-7.2783"
+ECA-017,ecart_a_examiner,2026-05-23,depot,ETH,1.6891,PLAT-ECA-017,PORT-ECA-017,COMP-ECA-017,"montants divergents entre sources : plateforme=1.6891, portefeuille=1.6891, comptabilite=1.858"
+ECA-018,ecart_a_examiner,2026-06-25,retrait,DAI,-7.607,PLAT-ECA-018,PORT-ECA-018,COMP-ECA-018,"montants divergents entre sources : plateforme=-7.607, portefeuille=-7.607, comptabilite=-8.3677"
+ECA-019,ecart_a_examiner,2026-03-01,reception,DAI,3.0897,PLAT-ECA-019,PORT-ECA-019,COMP-ECA-019,"montants divergents entre sources : plateforme=3.0897, portefeuille=3.0897, comptabilite=3.3987"
+ECA-020,ecart_a_examiner,2026-07-24,vente,WBTC,-3.8037,PLAT-ECA-020,PORT-ECA-020,COMP-ECA-020,"montants divergents entre sources : plateforme=-3.8037, portefeuille=-3.8037, comptabilite=-4.1841"
+ECA-021,ecart_a_examiner,2026-01-03,depot,DAI,2.1682,PLAT-ECA-021,PORT-ECA-021,COMP-ECA-021,"montants divergents entre sources : plateforme=2.1682, portefeuille=2.1682, comptabilite=2.385"
+ECA-022,ecart_a_examiner,2026-01-20,reception,DAI,2.1042,PLAT-ECA-022,PORT-ECA-022,COMP-ECA-022,"montants divergents entre sources : plateforme=2.1042, portefeuille=2.1042, comptabilite=2.3146"
+ECA-023,ecart_a_examiner,2026-11-02,frais,WBTC,-5.3039,PLAT-ECA-023,PORT-ECA-023,COMP-ECA-023,"montants divergents entre sources : plateforme=-5.3039, portefeuille=-5.3039, comptabilite=-5.8343"
+ECA-024,ecart_a_examiner,2026-04-18,vente,USDC,-3.9269,PLAT-ECA-024,PORT-ECA-024,COMP-ECA-024,"montants divergents entre sources : plateforme=-3.9269, portefeuille=-3.9269, comptabilite=-4.3196"
+ECA-025,ecart_a_examiner,2026-06-27,retrait,ETH,-1.2775,PLAT-ECA-025,PORT-ECA-025,COMP-ECA-025,"montants divergents entre sources : plateforme=-1.2775, portefeuille=-1.2775, comptabilite=-1.4053"
+ECA-026,ecart_a_examiner,2026-04-03,envoi,DAI,-5.3657,PLAT-ECA-026,PORT-ECA-026,COMP-ECA-026,"montants divergents entre sources : plateforme=-5.3657, portefeuille=-5.3657, comptabilite=-5.9023"
+ECA-027,ecart_a_examiner,2026-07-23,envoi,WBTC,-1.1557,PLAT-ECA-027,PORT-ECA-027,COMP-ECA-027,"montants divergents entre sources : plateforme=-1.1557, portefeuille=-1.1557, comptabilite=-1.2713"
+ECA-028,ecart_a_examiner,2026-09-20,depot,USDC,4.6788,PLAT-ECA-028,PORT-ECA-028,COMP-ECA-028,"montants divergents entre sources : plateforme=4.6788, portefeuille=4.6788, comptabilite=5.1467"
+ECA-029,ecart_a_examiner,2026-10-01,reception,ETH,0.6406,PLAT-ECA-029,PORT-ECA-029,COMP-ECA-029,"montants divergents entre sources : plateforme=0.6406, portefeuille=0.6406, comptabilite=0.7047"
+ECA-030,ecart_a_examiner,2026-10-21,depot,DAI,3.8326,PLAT-ECA-030,PORT-ECA-030,COMP-ECA-030,"montants divergents entre sources : plateforme=3.8326, portefeuille=3.8326, comptabilite=4.2159"
+OP-0010,doublon_possible,2026-08-09,depot,USDC,10.0977,PLAT-OP-0010,PORT-OP-0010,"COMP-OP-0010, COMP-OP-0010-BIS",2 lignes dans la source comptabilite
+OP-0049,doublon_possible,2026-11-26,envoi,WBTC,-1.8136,PLAT-OP-0049,PORT-OP-0049,"COMP-OP-0049, COMP-OP-0049-BIS",2 lignes dans la source comptabilite
+OP-0051,doublon_possible,2026-04-13,vente,WBTC,-5.4483,PLAT-OP-0051,PORT-OP-0051,"COMP-OP-0051, COMP-OP-0051-BIS",2 lignes dans la source comptabilite
+OP-0128,doublon_possible,2026-09-07,achat,WBTC,3.1027,PLAT-OP-0128,PORT-OP-0128,"COMP-OP-0128, COMP-OP-0128-BIS",2 lignes dans la source comptabilite
+OP-0219,doublon_possible,2026-05-26,depot,USDC,6.705,PLAT-OP-0219,PORT-OP-0219,"COMP-OP-0219, COMP-OP-0219-BIS",2 lignes dans la source comptabilite
+OP-0234,doublon_possible,2026-05-19,frais,DAI,-8.202,PLAT-OP-0234,PORT-OP-0234,"COMP-OP-0234, COMP-OP-0234-BIS",2 lignes dans la source comptabilite
+OP-0252,doublon_possible,2026-01-25,frais,ETH,-7.9054,PLAT-OP-0252,PORT-OP-0252,"COMP-OP-0252, COMP-OP-0252-BIS",2 lignes dans la source comptabilite
+OP-0295,doublon_possible,2026-08-07,reception,DAI,3.2103,PLAT-OP-0295,PORT-OP-0295,"COMP-OP-0295, COMP-OP-0295-BIS",2 lignes dans la source comptabilite
+OP-0308,doublon_possible,2026-09-03,achat,ETH,0.4318,PLAT-OP-0308,PORT-OP-0308,"COMP-OP-0308, COMP-OP-0308-BIS",2 lignes dans la source comptabilite
+OP-0314,doublon_possible,2026-04-12,depot,USDC,10.9796,PLAT-OP-0314,PORT-OP-0314,"COMP-OP-0314, COMP-OP-0314-BIS",2 lignes dans la source comptabilite
+OP-0334,doublon_possible,2026-02-15,retrait,WBTC,-11.9031,PLAT-OP-0334,PORT-OP-0334,"COMP-OP-0334, COMP-OP-0334-BIS",2 lignes dans la source comptabilite
+OP-0371,doublon_possible,2026-03-15,reception,WBTC,6.8659,PLAT-OP-0371,PORT-OP-0371,"COMP-OP-0371, COMP-OP-0371-BIS",2 lignes dans la source comptabilite
+OP-0413,doublon_possible,2026-05-16,frais,DAI,-11.0067,PLAT-OP-0413,PORT-OP-0413,"COMP-OP-0413, COMP-OP-0413-BIS",2 lignes dans la source comptabilite
+OP-0454,doublon_possible,2026-06-04,reception,WBTC,6.4705,PLAT-OP-0454,PORT-OP-0454,"COMP-OP-0454, COMP-OP-0454-BIS",2 lignes dans la source comptabilite
+OP-0455,doublon_possible,2026-03-01,envoi,ETH,-9.5965,PLAT-OP-0455,PORT-OP-0455,"COMP-OP-0455, COMP-OP-0455-BIS",2 lignes dans la source comptabilite
+OP-0467,doublon_possible,2026-01-18,vente,USDC,-9.79,PLAT-OP-0467,PORT-OP-0467,"COMP-OP-0467, COMP-OP-0467-BIS",2 lignes dans la source comptabilite
+OP-0468,doublon_possible,2026-11-25,frais,ETH,-6.8077,PLAT-OP-0468,PORT-OP-0468,"COMP-OP-0468, COMP-OP-0468-BIS",2 lignes dans la source comptabilite
+OP-0533,doublon_possible,2026-06-04,achat,ETH,9.6057,PLAT-OP-0533,PORT-OP-0533,"COMP-OP-0533, COMP-OP-0533-BIS",2 lignes dans la source comptabilite
+OP-0568,doublon_possible,2026-04-18,frais,WBTC,-2.4583,PLAT-OP-0568,PORT-OP-0568,"COMP-OP-0568, COMP-OP-0568-BIS",2 lignes dans la source comptabilite
+OP-0600,doublon_possible,2026-08-02,reception,ETH,5.5691,PLAT-OP-0600,PORT-OP-0600,"COMP-OP-0600, COMP-OP-0600-BIS",2 lignes dans la source comptabilite
+OP-0626,doublon_possible,2026-07-17,achat,ETH,6.4846,PLAT-OP-0626,PORT-OP-0626,"COMP-OP-0626, COMP-OP-0626-BIS",2 lignes dans la source comptabilite
+OP-0636,doublon_possible,2026-09-11,depot,DAI,9.1359,PLAT-OP-0636,PORT-OP-0636,"COMP-OP-0636, COMP-OP-0636-BIS",2 lignes dans la source comptabilite
+OP-0665,doublon_possible,2026-12-02,depot,WBTC,3.7328,PLAT-OP-0665,PORT-OP-0665,"COMP-OP-0665, COMP-OP-0665-BIS",2 lignes dans la source comptabilite
+OP-0693,doublon_possible,2026-12-20,achat,DAI,8.8268,PLAT-OP-0693,PORT-OP-0693,"COMP-OP-0693, COMP-OP-0693-BIS",2 lignes dans la source comptabilite
+OP-0733,doublon_possible,2026-10-23,reception,WBTC,4.7432,PLAT-OP-0733,PORT-OP-0733,"COMP-OP-0733, COMP-OP-0733-BIS",2 lignes dans la source comptabilite
+OP-0823,doublon_possible,2026-12-14,retrait,ETH,-4.1718,PLAT-OP-0823,PORT-OP-0823,"COMP-OP-0823, COMP-OP-0823-BIS",2 lignes dans la source comptabilite
+OP-0833,doublon_possible,2026-07-02,frais,WBTC,-4.869,PLAT-OP-0833,PORT-OP-0833,"COMP-OP-0833, COMP-OP-0833-BIS",2 lignes dans la source comptabilite
+OP-0836,doublon_possible,2026-09-06,achat,ETH,1.125,PLAT-OP-0836,PORT-OP-0836,"COMP-OP-0836, COMP-OP-0836-BIS",2 lignes dans la source comptabilite
+OP-0837,doublon_possible,2026-02-25,frais,ETH,-11.5328,PLAT-OP-0837,PORT-OP-0837,"COMP-OP-0837, COMP-OP-0837-BIS",2 lignes dans la source comptabilite
+OP-0854,doublon_possible,2026-01-20,retrait,USDC,-0.6225,PLAT-OP-0854,PORT-OP-0854,"COMP-OP-0854, COMP-OP-0854-BIS",2 lignes dans la source comptabilite
+ORP-001,ecart_a_examiner,2026-10-23,depot,WBTC,5.5584,,,COMP-ORP-001,opération présente uniquement dans : comptabilite
+ORP-002,ecart_a_examiner,2026-11-04,vente,USDC,-4.9304,PLAT-ORP-002,,,opération présente uniquement dans : plateforme
+ORP-003,ecart_a_examiner,2026-02-07,reception,DAI,1.0358,,PORT-ORP-003,,opération présente uniquement dans : portefeuille
+ORP-004,ecart_a_examiner,2026-02-15,frais,USDC,-2.5901,PLAT-ORP-004,,,opération présente uniquement dans : plateforme
+ORP-005,ecart_a_examiner,2026-03-06,achat,ETH,2.2481,,PORT-ORP-005,,opération présente uniquement dans : portefeuille
+ORP-006,ecart_a_examiner,2026-09-18,vente,WBTC,-4.178,,,COMP-ORP-006,opération présente uniquement dans : comptabilite
+ORP-007,ecart_a_examiner,2026-07-04,achat,USDC,4.385,PLAT-ORP-007,,,opération présente uniquement dans : plateforme
+ORP-008,ecart_a_examiner,2026-03-01,vente,WBTC,-5.4116,PLAT-ORP-008,,,opération présente uniquement dans : plateforme
+ORP-009,ecart_a_examiner,2026-01-11,envoi,ETH,-1.1308,PLAT-ORP-009,,,opération présente uniquement dans : plateforme
+ORP-010,ecart_a_examiner,2026-11-25,retrait,USDC,-0.5496,,,COMP-ORP-010,opération présente uniquement dans : comptabilite
+ORP-011,ecart_a_examiner,2026-08-24,achat,USDC,4.2564,PLAT-ORP-011,,,opération présente uniquement dans : plateforme
+ORP-012,ecart_a_examiner,2026-08-17,retrait,ETH,-2.361,PLAT-ORP-012,,,opération présente uniquement dans : plateforme
+ORP-013,ecart_a_examiner,2026-07-05,retrait,ETH,-3.439,,PORT-ORP-013,,opération présente uniquement dans : portefeuille
+ORP-014,ecart_a_examiner,2026-09-10,envoi,DAI,-4.0916,PLAT-ORP-014,,,opération présente uniquement dans : plateforme
+ORP-015,ecart_a_examiner,2026-07-10,vente,ETH,-1.4421,PLAT-ORP-015,,,opération présente uniquement dans : plateforme
+ORP-016,ecart_a_examiner,2026-10-18,envoi,WBTC,-0.6988,PLAT-ORP-016,,,opération présente uniquement dans : plateforme
+ORP-017,ecart_a_examiner,2026-07-12,vente,USDC,-2.2716,,,COMP-ORP-017,opération présente uniquement dans : comptabilite
+ORP-018,ecart_a_examiner,2026-12-10,reception,USDC,2.0346,,PORT-ORP-018,,opération présente uniquement dans : portefeuille
+ORP-019,ecart_a_examiner,2026-10-08,achat,USDC,2.4256,PLAT-ORP-019,,,opération présente uniquement dans : plateforme
+ORP-020,ecart_a_examiner,2026-03-09,achat,ETH,1.5744,,,COMP-ORP-020,opération présente uniquement dans : comptabilite
+ORP-021,ecart_a_examiner,2026-05-27,depot,USDC,4.9071,,PORT-ORP-021,,opération présente uniquement dans : portefeuille
+ORP-022,ecart_a_examiner,2026-04-06,depot,ETH,2.4855,,,COMP-ORP-022,opération présente uniquement dans : comptabilite
+ORP-023,ecart_a_examiner,2026-01-27,retrait,WBTC,-4.4682,,,COMP-ORP-023,opération présente uniquement dans : comptabilite
+ORP-024,ecart_a_examiner,2026-12-05,envoi,USDC,-5.7043,,,COMP-ORP-024,opération présente uniquement dans : comptabilite
+ORP-025,ecart_a_examiner,2026-11-27,achat,WBTC,3.8565,PLAT-ORP-025,,,opération présente uniquement dans : plateforme
+ORP-026,ecart_a_examiner,2026-10-01,envoi,USDC,-0.9485,PLAT-ORP-026,,,opération présente uniquement dans : plateforme
+ORP-027,ecart_a_examiner,2026-08-19,depot,WBTC,3.874,PLAT-ORP-027,,,opération présente uniquement dans : plateforme
+ORP-028,ecart_a_examiner,2026-02-24,achat,DAI,1.3525,,,COMP-ORP-028,opération présente uniquement dans : comptabilite
+ORP-029,ecart_a_examiner,2026-11-02,reception,ETH,5.2786,PLAT-ORP-029,,,opération présente uniquement dans : plateforme
+ORP-030,ecart_a_examiner,2026-09-27,retrait,WBTC,-3.7262,,,COMP-ORP-030,opération présente uniquement dans : comptabilite
